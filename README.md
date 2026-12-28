@@ -2,6 +2,8 @@
 
 3D 화면에서 물체를 클릭해 선택하는 React Three Fiber 데모
 
+[데모](https://pollygotacracker.github.io/r3f-mesh-picker/)
+
 | 빵 | 상자 |
 | :-: | :-: |
 | ![빵 장면에서 Short Baguette를 선택한 화면](docs/bread.png) | ![상자 장면에서 BOX3을 선택한 화면](docs/box.png) |
