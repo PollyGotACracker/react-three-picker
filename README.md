@@ -1,8 +1,8 @@
-# R3F Mesh Picker
+# React Three Picker
 
 3D 화면에서 물체를 클릭해 선택하는 React Three Fiber 데모
 
-[데모](https://pollygotacracker.github.io/r3f-mesh-picker/)
+[데모](https://pollygotacracker.github.io/react-three-picker/)
 
 | 빵 | 상자 |
 | :-: | :-: |

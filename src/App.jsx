@@ -26,7 +26,7 @@ export default function App() {
         </Suspense>
       </Canvas>
 
-      <h1 className="title">R3F Mesh Picker</h1>
+      <h1 className="title">React Three Picker</h1>
       <div className="panel">
         <output className="status" data-selected={selectedName !== null}>
           {selectedName ?? "선택한 물체 없음"}
