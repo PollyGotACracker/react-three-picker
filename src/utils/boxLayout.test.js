@@ -17,3 +17,9 @@ test("줄 수로 나누어떨어지지 않아도 모든 상자를 바닥 안에 
     assert.ok(Math.abs(z) + 3 <= floorLength / 2);
   }
 });
+
+test("상자가 지정한 줄 수를 채우지 못하면 채운 줄만 바닥 중앙에 배치한다", () => {
+  const { positions, floorLength } = getBoxLayout({ boxCount: 4, rowCount: 3, boxSize: 6 });
+  assert.equal(floorLength, 24);
+  assert.deepEqual(positions, [[-4, 7], [4, 7], [-4, -7], [4, -7]]);
+});
